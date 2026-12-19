@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MDocAgent generated data and experiment files
+/data/
+/tmp/
+/results/
+/outputs/
+/checkpoints/
+/cache/
+*.log
+*.pkl
+*.npy
+
+# Model weights and downloaded checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Local credentials
+.env.*
+!.env.example
